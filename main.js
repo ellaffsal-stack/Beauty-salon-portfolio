@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const lightboxClose = document.getElementById('lightboxClose');
 
     let currentLang = localStorage.getItem('beauty_salon_lang') || 'ar';
-    let currentTheme = localStorage.getItem('beauty_salon_theme') || 'light';
+    let currentTheme = localStorage.getItem('beauty_salon_theme') || 'dark';
 
     function applyTheme(theme) {
         htmlEl.setAttribute('data-theme', theme);
