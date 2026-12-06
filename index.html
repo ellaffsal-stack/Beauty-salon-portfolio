@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بيوتي صالون | Beauty Salon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@500;700;800&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-video-container">
+        <video id="bgVideo" autoplay muted loop playsinline poster="تسريحه1.jpeg">
+            <source src="video.mp4" type="video/mp4">
+        </video>
+        <div class="bg-video-veil"></div>
+    </div>
+
+    <header class="vip-header glossy-gold">
+        <div class="container header-inner">
+            <a href="#hero" class="brand">
+                <i class="fa-solid fa-crown gold-icon"></i>
+                <div class="brand-text">
+                    <span class="brand-title" data-ar="بيوتي صالون" data-en="Beauty Salon">بيوتي صالون</span>
+                    <span class="brand-sub" data-ar="دار الجمال والفخامة" data-en="House of Royal Beauty">دار الجمال والفخامة</span>
+                </div>
+            </a>
+
+            <nav class="vip-nav">
+                <a href="#about" data-ar="هويتنا" data-en="Identity">هويتنا</a>
+                <a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a>
+                <a href="#prices" data-ar="الأسعار" data-en="Pricing">الأسعار</a>
+                <a href="#gallery" data-ar="المعرض" data-en="Gallery">المعرض</a>
+            </nav>
+
+            <div class="controls">
+                <button id="langToggle" class="control-btn" aria-label="تغيير اللغة">
+                    <i class="fa-solid fa-globe"></i>
+                    <span id="langText">EN</span>
+                </button>
+                <button id="themeToggle" class="control-btn" aria-label="تغيير المظهر">
+                    <i class="fa-solid fa-moon" id="themeIcon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="container">
+            <div class="vip-card glossy-gold hero-card">
+                <div class="card-ornament top-left"></div>
+                <div class="card-ornament top-right"></div>
+                <div class="card-ornament bottom-left"></div>
+                <div class="card-ornament bottom-right"></div>
+
+                <span class="vip-badge" data-ar="تجربة استثنائية لكبار الشخصيات" data-en="EXCLUSIVE VIP EXPERIENCE">تجربة استثنائية لكبار الشخصيات</span>
+                <h1 class="hero-title" data-ar="بيوتي صالون | Beauty Salon" data-en="Beauty Salon | بيوتي صالون">بيوتي صالون | Beauty Salon</h1>
+                <div class="gold-divider"><i class="fa-solid fa-gem"></i></div>
+                <p class="hero-desc" data-ar="حيث تلتقي نعومة البيج الذهبي ببريق الزجاج المصقول؛ صُمّم بيوتي صالون ليكون قصركِ الخاص للجمال المتكامل بأجواء تحاكي أرقى الفنادق العالمية وقاعات الاحتفالات الملكية." data-en="Where warm golden beige meets glossy crystal glass; Beauty Salon is crafted as your private sanctuary for holistic beauty echoing five-star luxury hotels and royal ballrooms.">
+                    حيث تلتقي نعومة البيج الذهبي ببريق الزجاج المصقول؛ صُمّم بيوتي صالون ليكون قصركِ الخاص للجمال المتكامل بأجواء تحاكي أرقى الفنادق العالمية وقاعات الاحتفالات الملكية.
+                </p>
+                <div class="hero-actions">
+                    <a href="#prices" class="btn-gold" data-ar="قائمة الأسعار" data-en="Price List">قائمة الأسعار</a>
+                    <a href="#gallery" class="btn-glass" data-ar="المعرض الملكي" data-en="Royal Gallery">المعرض الملكي</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="section-head">
+                <span class="sub-heading" data-ar="فلسفة الفخامة" data-en="PHILOSOPHY OF LUXURY">فلسفة الفخامة</span>
+                <h2 class="section-title" data-ar="رفاهية صُمّمت لتليق بملكات الجمال" data-en="Luxury Crafted for Royalty">رفاهية صُمّمت لتليق بملكات الجمال</h2>
+            </div>
+
+            <div class="cards-grid three-cols">
+                <div class="vip-card glossy-gold info-card">
+                    <div class="icon-ring"><i class="fa-solid fa-crown"></i></div>
+                    <h3 data-ar="أجنحة VIP فندقية" data-en="Hotel-Grade VIP Suites">أجنحة VIP فندقية</h3>
+                    <p data-ar="خصوصية تامة وبريق ذهبي هادئ في أجنحة مجهزة بأعلى معايير الضيافة الفاخرة لتجهيز العرائس وكبار الضيوف." data-en="Complete privacy and golden serenity in suites equipped with the highest hospitality standards for brides and VIP guests.">
+                        خصوصية تامة وبريق ذهبي هادئ في أجنحة مجهزة بأعلى معايير الضيافة الفاخرة لتجهيز العرائس وكبار الضيوف.
+                    </p>
+                </div>
+
+                <div class="vip-card glossy-gold info-card">
+                    <div class="icon-ring"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <h3 data-ar="إبداع فني متفرّد" data-en="Bespoke Artistry">إبداع فني متفرّد</h3>
+                    <p data-ar="فريق من ألمع الخبيرات في فنون التسريحات، المكياج، وابتكار ألوان الشعر بأسلوب يبرز جمالكِ الطبيعي بفخامة." data-en="An elite team of master stylists in haute coiffure, makeup, and hair coloring tailored to highlight your natural beauty.">
+                        فريق من ألمع الخبيرات في فنون التسريحات، المكياج، وابتكار ألوان الشعر بأسلوب يبرز جمالكِ الطبيعي بفخامة.
+                    </p>
+                </div>
+
+                <div class="vip-card glossy-gold info-card">
+                    <div class="icon-ring"><i class="fa-solid fa-spa"></i></div>
+                    <h3 data-ar="مستحضرات الذهب والعناية" data-en="Gold-Infused Care">مستحضرات الذهب والعناية</h3>
+                    <p data-ar="نستخدم أرقى المستحضرات العالمية الغنية بجزئيات الذهب والكولاجين لحماية الشعر والبشرة ومنحهما إشراقة ملكية." data-en="We use prestigious global formulations enriched with gold particles and collagen to protect and illuminate hair and skin.">
+                        نستخدم أرقى المستحضرات العالمية الغنية بجزئيات الذهب والكولاجين لحماية الشعر والبشرة ومنحهما إشراقة ملكية.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section-padding">
+        <div class="container">
+            <div class="section-head">
+                <span class="sub-heading" data-ar="أقسام الصالون" data-en="SALON DEPARTMENTS">أقسام الصالون</span>
+                <h2 class="section-title" data-ar="خدمات متكاملة تحت سقف واحد" data-en="Comprehensive Luxury Services">خدمات متكاملة تحت سقف واحد</h2>
+            </div>
+
+            <div class="cards-grid five-cols">
+                <div class="vip-card glossy-gold service-card">
+                    <i class="fa-solid fa-crown service-icon"></i>
+                    <h3 data-ar="التسريحات الملكية" data-en="Royal Hairstyles">التسريحات الملكية</h3>
+                    <p data-ar="تصاميم شعر كلاسيكية وعصرية تضفي حضوراً ساحراً في حفلات الزفاف والسهرات الكبرى." data-en="Classic and modern sculptural hairstyles crafted for grand weddings and evening galas.">
+                        تصاميم شعر كلاسيكية وعصرية تضفي حضوراً ساحراً في حفلات الزفاف والسهرات الكبرى.
+                    </p>
+                </div>
+
+                <div class="vip-card glossy-gold service-card">
+                    <i class="fa-solid fa-eye service-icon"></i>
+                    <h3 data-ar="المكياج الفاخر" data-en="Haute Makeup">المكياج الفاخر</h3>
+                    <p data-ar="إطلالات مخملية راقية تبرز ملامحكِ بدقة متناهية وثبات مثالي طوال المناسبة." data-en="Velvety finishes accentuating your features with precision and all-night longevity.">
+                        إطلالات مخملية راقية تبرز ملامحكِ بدقة متناهية وثبات مثالي طوال المناسبة.
+                    </p>
+                </div>
+
+                <div class="vip-card glossy-gold service-card">
+                    <i class="fa-solid fa-palette service-icon"></i>
+                    <h3 data-ar="الصبغات والألوان" data-en="Bespoke Hair Color">الصبغات والألوان</h3>
+                    <p data-ar="تدرجات لونية متناغمة وتقنيات تفتيح آمنة تمنح شعركِ بريقاً صحياً ولمعاناً استثنائياً." data-en="Harmonious color blends and safe lightening techniques imparting healthy shine and depth.">
+                        تدرجات لونية متناغمة وتقنيات تفتيح آمنة تمنح شعركِ بريقاً صحياً ولمعاناً استثنائياً.
+                    </p>
+                </div>
+
+                <div class="vip-card glossy-gold service-card">
+                    <i class="fa-solid fa-hand-sparkles service-icon"></i>
+                    <h3 data-ar="فن الأظافر" data-en="Nail Couture">فن الأظافر</h3>
+                    <p data-ar="عناية متكاملة وتصاميم فنية راقية بأجود أنواع الطلاء والكريستال لإطلالة مكتملة." data-en="Comprehensive nail care and artistic designs with premium polishes and crystal accents.">
+                        عناية متكاملة وتصاميم فنية راقية بأجود أنواع الطلاء والكريستال لإطلالة مكتملة.
+                    </p>
+                </div>
+
+                <div class="vip-card glossy-gold service-card">
+                    <i class="fa-solid fa-gem service-icon"></i>
+                    <h3 data-ar="العناية بالبشرة" data-en="Royal Skincare">العناية بالبشرة</h3>
+                    <p data-ar="جلسات نضارة وتنظيف عميق بأقنعة الذهب والكولاجين لاستعادة إشراقة البشرة المخملية." data-en="Deep facial rejuvenation with gold and collagen masks to restore a luminous complexion.">
+                        جلسات نضارة وتنظيف عميق بأقنعة الذهب والكولاجين لاستعادة إشراقة البشرة المخملية.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="prices" class="section-padding">
+        <div class="container">
+            <div class="section-head">
+                <span class="sub-heading" data-ar="قائمة الاستثمار في جمالكِ" data-en="ROYAL PRICE MENU">قائمة الاستثمار في جمالكِ</span>
+                <h2 class="section-title" data-ar="باقات وأسعار بيوتي صالون" data-en="Beauty Salon Packages & Pricing">باقات وأسعار بيوتي صالون</h2>
+            </div>
+
+            <div class="cards-grid three-cols">
+                <div class="vip-card glossy-gold price-card">
+                    <div class="price-header">
+                        <i class="fa-solid fa-crown gold-icon"></i>
+                        <h3 data-ar="التسريحات الملكية" data-en="Royal Hairstyles">التسريحات الملكية</h3>
+                    </div>
+                    <ul class="price-list">
+                        <li>
+                            <span data-ar="تسريحة ويفي / ناعمة" data-en="Soft Waves Styling">تسريحة ويفي / ناعمة</span>
+                            <strong class="price-tag" data-ar="250 ر.س" data-en="250 SAR">250 ر.س</strong>
+                        </li>
+                        <li>
+                            <span data-ar="تسريحة مرفوعة كلاسيكية" data-en="Classic Updo">تسريحة مرفوعة كلاسيكية</span>
+                            <strong class="price-tag" data-ar="350 ر.س" data-en="350 SAR">350 ر.س</strong>
+                        </li>
+                        <li>
+                            <span data-ar="تسريحة عروس VIP مع الطرحة" data-en="VIP Bridal Hairstyle">تسريحة عروس VIP مع الطرحة</span>
+                            <strong class="price-tag" data-ar="950 ر.س" data-en="950 SAR">950 ر.س</strong>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="vip-card glossy-gold price-card">
+                    <div class="price-header">
+                        <i class="fa-solid fa-eye gold-icon"></i>
+                        <h3 data-ar="المكياج الفاخر" data-en="Haute Makeup">المكياج الفاخر</h3>
+                    </div>
+                    <ul class="price-list">
+                        <li>
+                            <span data-ar="مكياج ناعم مخملي" data-en="Soft Velvet Makeup">مكياج ناعم مخملي</span>
+                            <strong class="price-tag" data-ar="300 ر.س" data-en="300 SAR">300 ر.س</strong>
+                        </li>
+                        <li>
+                            <span data-ar="مكياج سهرات فاخر مع رموش" data-en="Evening Gala Makeup">مكياج سهرات فاخر مع رموش</span>
+                            <strong class="price-tag" data-ar="450 ر.س" data-en="450 SAR">450 ر.س</strong>
+                        </li>
+                        <li>
+                            <span data-ar="مكياج عروس ملكي متكامل" data-en="Royal Bridal Makeup">مكياج عروس ملكي متكامل</span>
+                            <strong class="price-tag" data-ar="1,200 ر.س" data-en="1,200 SAR">1,200 ر.س</strong>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="vip-card glossy-gold price-card">
+                    <div class="price-header">
+                        <i class="fa-solid fa-palette gold-icon"></i>
+                        <h3 data-ar="الصبغات والألوان" data-en="Bespoke Hair Color">الصبغات والألوان</h3>
+                    </div>
+                    <ul class="price-list">
+                        <li>
+                            <span data-ar="صبغة لون واحد كامل" data-en="Full Single Color">صبغة لون واحد كامل</span>
+                            <strong class="price-tag" data-ar="400 ر.س" data-en="400 SAR">400 ر.س</strong>
+                        </li>
+                        <li>
+                            <span data-ar="هايلايت / بالياج ملكي" data-en="Royal Balayage / Highlights">هايلايت / بالياج ملكي</span>
+                            <strong class="price-tag" data-ar="750 ر.س" data-en="750 SAR">750 ر.س</strong>
+                        </li>
+                        <li>
+                            <span data-ar="معالجة الكافيار وحماية اللون" data-en="Caviar Color Protection">معالجة الكافيار وحماية اللون</span>
+                            <strong class="price-tag" data-ar="350 ر.س" data-en="350 SAR">350 ر.س</strong>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="vip-card glossy-gold price-card">
+                    <div class="price-header">
+                        <i class="fa-solid fa-hand-sparkles gold-icon"></i>
+                        <h3 data-ar="فن الأظافر" data-en="Nail Couture">فن الأظافر</h3>
+                    </div>
+                    <ul class="price-list">
+                        <li>
+                            <span data-ar="مانيكير وباديكير سبا ملكي" data-en="Royal Spa Mani & Pedi">مانيكير وباديكير سبا ملكي</span>
+                            <strong class="price-tag" data-ar="220 ر.س" data-en="220 SAR">220 ر.س</strong>
+                        </li>
+                        <li>
+                            <span data-ar="طلاء جل فرنسي / كروم" data-en="French / Chrome Gel Polish">طلاء جل فرنسي / كروم</span>
+                            <strong class="price-tag" data-ar="180 ر.س" data-en="180 SAR">180 ر.س</strong>
+                        </li>
+                        <li>
+                            <span data-ar="أكريليك / بوليجل مع تصميم فني" data-en="Acrylic / Polygel Nail Art">أكريليك / بوليجل مع تصميم فني</span>
+                            <strong class="price-tag" data-ar="320 ر.س" data-en="320 SAR">320 ر.س</strong>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="vip-card glossy-gold price-card">
+                    <div class="price-header">
+                        <i class="fa-solid fa-spa gold-icon"></i>
+                        <h3 data-ar="العناية بالبشرة" data-en="Royal Skincare">العناية بالبشرة</h3>
+                    </div>
+                    <ul class="price-list">
+                        <li>
+                            <span data-ar="تنظيف بشرة عميق هيدرافيشل" data-en="Deep HydraFacial Cleansing">تنظيف بشرة عميق هيدرافيشل</span>
+                            <strong class="price-tag" data-ar="380 ر.س" data-en="380 SAR">380 ر.س</strong>
+                        </li>
+                        <li>
+                            <span data-ar="جلسة قناع الذهب عيار 24" data-en="24K Gold Mask Therapy">جلسة قناع الذهب عيار 24</span>
+                            <strong class="price-tag" data-ar="550 ر.س" data-en="550 SAR">550 ر.س</strong>
+                        </li>
+                        <li>
+                            <span data-ar="جلسة نضارة الكولاجين الملكية" data-en="Royal Collagen Glow">جلسة نضارة الكولاجين الملكية</span>
+                            <strong class="price-tag" data-ar="450 ر.س" data-en="450 SAR">450 ر.س</strong>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="vip-card glossy-gold price-card featured-price">
+                    <span class="vip-badge" data-ar="الأكثر طلباً" data-en="MOST EXCLUSIVE">الأكثر طلباً</span>
+                    <div class="price-header">
+                        <i class="fa-solid fa-gem gold-icon"></i>
+                        <h3 data-ar="باقة القصر الملكية VIP" data-en="Royal Palace VIP Package">باقة القصر الملكية VIP</h3>
+                    </div>
+                    <ul class="price-list">
+                        <li>
+                            <span data-ar="جناح خاص + تسريحة + مكياج" data-en="Private Suite + Hair + Makeup">جناح خاص + تسريحة + مكياج</span>
+                            <strong class="price-tag" data-ar="1,850 ر.س" data-en="1,850 SAR">1,850 ر.س</strong>
+                        </li>
+                        <li>
+                            <span data-ar="عناية بشرة بالذهب + أظافر سبا" data-en="Gold Facial + Spa Nails">عناية بشرة بالذهب + أظافر سبا</span>
+                            <strong class="price-tag" data-ar="مشمول" data-en="Included">مشمول</strong>
+                        </li>
+                        <li>
+                            <span data-ar="ضيافة ملكية وتصوير خاص" data-en="Royal Hospitality & Lounge">ضيافة ملكية وتصوير خاص</span>
+                            <strong class="price-tag" data-ar="مشمول" data-en="Included">مشمول</strong>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section-padding">
+        <div class="container">
+            <div class="section-head">
+                <span class="sub-heading" data-ar="متحف الجمال" data-en="BEAUTY MUSEUM">متحف الجمال</span>
+                <h2 class="section-title" data-ar="معرض إبداعات بيوتي صالون" data-en="Beauty Salon Curated Gallery">معرض إبداعات بيوتي صالون</h2>
+            </div>
+
+            <div class="vip-card glossy-gold filter-card">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all" data-ar="جميع الأعمال" data-en="All Collections">جميع الأعمال</button>
+                    <button class="filter-btn" data-filter="hairstyle" data-ar="التسريحة" data-en="Hairstyles">التسريحة</button>
+                    <button class="filter-btn" data-filter="makeup" data-ar="المكياج" data-en="Makeup">المكياج</button>
+                    <button class="filter-btn" data-filter="dye" data-ar="الصبغة" data-en="Hair Color">الصبغة</button>
+                    <button class="filter-btn" data-filter="nails" data-ar="الأظافر" data-en="Nails">الأظافر</button>
+                    <button class="filter-btn" data-filter="skincare" data-ar="العناية بالبشرة" data-en="Skincare">العناية بالبشرة</button>
+                </div>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="vip-card glossy-gold gallery-card" data-category="hairstyle">
+                    <div class="img-frame">
+                        <img src="تسريحه1.jpeg" alt="تسريحة ملكية 1" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="التسريحة" data-en="Hairstyle">التسريحة</span>
+                        <h4 data-ar="تسريحة ملكية فاخرة I" data-en="Royal Coiffure I">تسريحة ملكية فاخرة I</h4>
+                    </div>
+                </div>
+
+                <div class="vip-card glossy-gold gallery-card" data-category="hairstyle">
+                    <div class="img-frame">
+                        <img src="تسريحه2.jpeg" alt="تسريحة ملكية 2" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="التسريحة" data-en="Hairstyle">التسريحة</span>
+                        <h4 data-ar="تسريحة ملكية فاخرة II" data-en="Royal Coiffure II">تسريحة ملكية فاخرة II</h4>
+                    </div>
+                </div>
+
+                <div class="vip-card glossy-gold gallery-card" data-category="hairstyle">
+                    <div class="img-frame">
+                        <img src="تسريحه3.jpeg" alt="تسريحة ملكية 3" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="التسريحة" data-en="Hairstyle">التسريحة</span>
+                        <h4 data-ar="تسريحة ملكية فاخرة III" data-en="Royal Coiffure III">تسريحة ملكية فاخرة III</h4>
+                    </div>
+                </div>
+
+                <div class="vip-card glossy-gold gallery-card" data-category="hairstyle">
+                    <div class="img-frame">
+                        <img src="تسريحه4.jpeg" alt="تسريحة ملكية 4" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="التسريحة" data-en="Hairstyle">التسريحة</span>
+                        <h4 data-ar="تسريحة ملكية فاخرة IV" data-en="Royal Coiffure IV">تسريحة ملكية فاخرة IV</h4>
+                    </div>
+                </div>
+
+                <div class="vip-card glossy-gold gallery-card" data-category="makeup">
+                    <div class="img-frame">
+                        <img src="مكياج1.jpeg" alt="مكياج فاخر 1" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="المكياج" data-en="Makeup">المكياج</span>
+                        <h4 data-ar="إطلالة مخملية I" data-en="Velvet Glamour I">إطلالة مخملية I</h4>
+                    </div>
+                </div>
+
+                <div class="vip-card glossy-gold gallery-card" data-category="makeup">
+                    <div class="img-frame">
+                        <img src="مكياج2.jpeg" alt="مكياج فاخر 2" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="المكياج" data-en="Makeup">المكياج</span>
+                        <h4 data-ar="إطلالة مخملية II" data-en="Velvet Glamour II">إطلالة مخملية II</h4>
+                    </div>
+                </div>
+
+                <div class="vip-card glossy-gold gallery-card" data-category="makeup">
+                    <div class="img-frame">
+                        <img src="مكياج3.jpeg" alt="مكياج فاخر 3" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="المكياج" data-en="Makeup">المكياج</span>
+                        <h4 data-ar="إطلالة مخملية III" data-en="Velvet Glamour III">إطلالة مخملية III</h4>
+                    </div>
+                </div>
+
+                <div class="vip-card glossy-gold gallery-card" data-category="makeup">
+                    <div class="img-frame">
+                        <img src="مكياج4.jpeg" alt="مكياج فاخر 4" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="المكياج" data-en="Makeup">المكياج</span>
+                        <h4 data-ar="إطلالة مخملية IV" data-en="Velvet Glamour IV">إطلالة مخملية IV</h4>
+                    </div>
+                </div>
+
+                <div class="vip-card glossy-gold gallery-card" data-category="dye">
+                    <div class="img-frame">
+                        <img src="صبغه1.jpeg" alt="صبغة شعر 1" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="الصبغة" data-en="Hair Color">الصبغة</span>
+                        <h4 data-ar="بريق الألوان الملكية I" data-en="Royal Radiance Color I">بريق الألوان الملكية I</h4>
+                    </div>
+                </div>
+
+                <div class="vip-card glossy-gold gallery-card" data-category="dye">
+                    <div class="img-frame">
+                        <img src="صبغه2.jpeg" alt="صبغة شعر 2" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="الصبغة" data-en="Hair Color">الصبغة</span>
+                        <h4 data-ar="بريق الألوان الملكية II" data-en="Royal Radiance Color II">بريق الألوان الملكية II</h4>
+                    </div>
+                </div>
+
+                <div class="vip-card glossy-gold gallery-card" data-category="dye">
+                    <div class="img-frame">
+                        <img src="صبغه3.jpeg" alt="صبغة شعر 3" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="الصبغة" data-en="Hair Color">الصبغة</span>
+                        <h4 data-ar="بريق الألوان الملكية III" data-en="Royal Radiance Color III">بريق الألوان الملكية III</h4>
+                    </div>
+                </div>
+
+                <div class="vip-card glossy-gold gallery-card" data-category="dye">
+                    <div class="img-frame">
+                        <img src="صبغه4.jpeg" alt="صبغة شعر 4" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="الصبغة" data-en="Hair Color">الصبغة</span>
+                        <h4 data-ar="بريق الألوان الملكية IV" data-en="Royal Radiance Color IV">بريق الألوان الملكية IV</h4>
+                    </div>
+                </div>
+
+                <div class="vip-card glossy-gold gallery-card" data-category="nails">
+                    <div class="img-frame">
+                        <img src="اظافر1.jpeg" alt="تصميم أظافر 1" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="الأظافر" data-en="Nails">الأظافر</span>
+                        <h4 data-ar="تصميم أظافر راقٍ I" data-en="Haute Nail Art I">تصميم أظافر راقٍ I</h4>
+                    </div>
+                </div>
+
+                <div class="vip-card glossy-gold gallery-card" data-category="nails">
+                    <div class="img-frame">
+                        <img src="اظافر2.jpeg" alt="تصميم أظافر 2" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="الأظافر" data-en="Nails">الأظافر</span>
+                        <h4 data-ar="تصميم أظافر راقٍ II" data-en="Haute Nail Art II">تصميم أظافر راقٍ II</h4>
+                    </div>
+                </div>
+
+                <div class="vip-card glossy-gold gallery-card" data-category="nails">
+                    <div class="img-frame">
+                        <img src="اظافر3.jpeg" alt="تصميم أظافر 3" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="الأظافر" data-en="Nails">الأظافر</span>
+                        <h4 data-ar="تصميم أظافر راقٍ III" data-en="Haute Nail Art III">تصميم أظافر راقٍ III</h4>
+                    </div>
+                </div>
+
+                <div class="vip-card glossy-gold gallery-card" data-category="nails">
+                    <div class="img-frame">
+                        <img src="اظافر4.jpeg" alt="تصميم أظافر 4" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="الأظافر" data-en="Nails">الأظافر</span>
+                        <h4 data-ar="تصميم أظافر راقٍ IV" data-en="Haute Nail Art IV">تصميم أظافر راقٍ IV</h4>
+                    </div>
+                </div>
+
+                <div class="vip-card glossy-gold gallery-card" data-category="skincare">
+                    <div class="img-frame">
+                        <img src="عنايه1.jpeg" alt="عناية بالبشرة 1" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="العناية بالبشرة" data-en="Skincare">العناية بالبشرة</span>
+                        <h4 data-ar="إشراقة الذهب للبشرة I" data-en="Golden Glow Facial I">إشراقة الذهب للبشرة I</h4>
+                    </div>
+                </div>
+
+                <div class="vip-card glossy-gold gallery-card" data-category="skincare">
+                    <div class="img-frame">
+                        <img src="عنايه2.jpeg" alt="عناية بالبشرة 2" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="العناية بالبشرة" data-en="Skincare">العناية بالبشرة</span>
+                        <h4 data-ar="إشراقة الذهب للبشرة II" data-en="Golden Glow Facial II">إشراقة الذهب للبشرة II</h4>
+                    </div>
+                </div>
+
+                <div class="vip-card glossy-gold gallery-card" data-category="skincare">
+                    <div class="img-frame">
+                        <img src="عنايه3.jpeg" alt="عناية بالبشرة 3" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="العناية بالبشرة" data-en="Skincare">العناية بالبشرة</span>
+                        <h4 data-ar="إشراقة الذهب للبشرة III" data-en="Golden Glow Facial III">إشراقة الذهب للبشرة III</h4>
+                    </div>
+                </div>
+
+                <div class="vip-card glossy-gold gallery-card" data-category="skincare">
+                    <div class="img-frame">
+                        <img src="عنايه4.jpeg" alt="عناية بالبشرة 4" loading="lazy">
+                        <div class="img-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <div class="card-caption">
+                        <span class="cat-tag" data-ar="العناية بالبشرة" data-en="Skincare">العناية بالبشرة</span>
+                        <h4 data-ar="إشراقة الذهب للبشرة IV" data-en="Golden Glow Facial IV">إشراقة الذهب للبشرة IV</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="vip-footer">
+        <div class="container">
+            <div class="vip-card glossy-gold footer-card">
+                <i class="fa-solid fa-crown gold-icon"></i>
+                <h3 data-ar="بيوتي صالون | Beauty Salon" data-en="Beauty Salon | بيوتي صالون">بيوتي صالون | Beauty Salon</h3>
+                <p data-ar="جميع الحقوق محفوظة © 2026 - رمز الفخامة والجمال الملكي" data-en="All Rights Reserved © 2026 - Symbol of Royal Beauty & Luxury">جميع الحقوق محفوظة © 2026 - رمز الفخامة والجمال الملكي</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="lightboxModal" class="lightbox">
+        <span class="lightbox-close" id="lightboxClose">&times;</span>
+        <div class="vip-card glossy-gold lightbox-content">
+            <img id="lightboxImg" src="" alt="">
+            <h4 id="lightboxCaption"></h4>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
